@@ -94,6 +94,8 @@ def process_all_data(raw_dir=r'e:\analysis\Marketing PME\Curitiba-Senior-Analyti
         senior_df = load_senior_population(senior_file)
         senior_df.to_csv(os.path.join(processed_dir, 'senior_population_clean.csv'), index=False)
         print("Senior population data processed.")
+    else:
+        print(f"Senior population file not found at: {senior_file}")
 
     print("All data processing completed. Check", processed_dir, "for files.")
 

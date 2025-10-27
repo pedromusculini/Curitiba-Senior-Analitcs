@@ -7,7 +7,7 @@ import os
 
 def load_data():
     """Load all processed data files."""
-    data_dir = Path('../data/processed')
+    data_dir = Path('data/processed')
 
     dataframes = {}
     files = {
@@ -46,7 +46,7 @@ def create_summary_table(dataframes):
         })
 
     summary_df = pd.DataFrame(summary)
-    summary_df.to_csv('../outputs/dataset_summary.csv', index=False)
+    summary_df.to_csv('outputs/dataset_summary.csv', index=False)
     return summary_df
 
 def analyze_senior_population(senior_df):
@@ -67,7 +67,7 @@ def analyze_senior_population(senior_df):
 
 def create_visualizations(dataframes):
     """Create visualizations for the analysis."""
-    outputs_dir = Path('../outputs')
+    outputs_dir = Path('outputs')
     outputs_dir.mkdir(exist_ok=True)
 
     # Senior population bar chart
@@ -107,7 +107,7 @@ def create_visualizations(dataframes):
 
 def generate_analysis_report(dataframes, senior_stats):
     """Generate a comprehensive analysis report."""
-    outputs_dir = Path('../outputs')
+    outputs_dir = Path('outputs')
     outputs_dir.mkdir(exist_ok=True)
 
     report = f"""
@@ -120,7 +120,7 @@ This report analyzes senior population trends and demographic patterns in Curiti
 {create_summary_table(dataframes).to_markdown()}
 
 ## Senior Population Analysis
-- **Total Senior Population**: {senior_stats.get('total_senior_pop', 'N/A'):,} individuals
+- **Total Senior Population**: {senior_stats.get('total_senior_pop', 'N/A')} individuals
 - **Average Senior Percentage**: {senior_stats.get('avg_senior_percentage', 'N/A'):.1f}%
 - **Number of Neighborhoods Analyzed**: {senior_stats.get('neighborhoods_count', 'N/A')}
 - **Neighborhood with Highest Senior Population**: {senior_stats.get('highest_senior_neighborhood', 'N/A')}

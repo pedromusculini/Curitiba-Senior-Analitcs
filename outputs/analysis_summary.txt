@@ -1,0 +1,39 @@
+
+# Curitiba Senior Analytics Report
+
+## Executive Summary
+This report analyzes senior population trends and demographic patterns in Curitiba, Brazil, combining World Bank economic indicators, Google Trends data, and local demographic information.
+
+## Data Overview
+|    | Dataset   |   Rows |   Columns |
+|---:|:----------|-------:|----------:|
+|  0 | main      |      0 |         0 |
+|  1 | country   |      0 |         0 |
+|  2 | indicator |      0 |         0 |
+|  3 | trends    |      0 |         0 |
+|  4 | ibge      |      0 |         0 |
+|  5 | senior    |      7 |         5 |
+
+## Senior Population Analysis
+- **Total Senior Population**: 16450 individuals
+- **Average Senior Percentage**: 17.3%
+- **Number of Neighborhoods Analyzed**: 7
+- **Neighborhood with Highest Senior Population**: Centro
+- **Neighborhood with Lowest Senior Population**: Rebouças
+
+## Key Insights
+1. **Population Distribution**: Senior citizens are distributed unevenly across Curitiba neighborhoods
+2. **Demographic Trends**: Understanding senior population patterns helps in planning healthcare and social services
+3. **Economic Correlations**: Analysis of economic indicators provides context for senior population trends
+
+## Recommendations
+1. Focus healthcare and senior services in high-density neighborhoods
+2. Monitor demographic changes for future planning
+3. Consider economic factors affecting senior population distribution
+
+## Visualizations Generated
+- Senior population distribution by neighborhood
+- Senior percentage breakdown by area
+- Economic indicator correlations
+
+For detailed visualizations, see the outputs folder.
